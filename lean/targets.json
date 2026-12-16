@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-233100-400D-InfinitelyChromaticTriangleFreeGraphsContainFiniteTrees",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "5182d8814a1890855d9013bb7704ea3a3dc355fc31e4ea4157e37f47862885c8",
+      "source": {
+        "revision": "967ceaa5717ed022f5f0f94b80f53affcdce9d3a",
+        "path": "README.md",
+        "sha256": "82d7bc1c918152e4add2e8fa890341e3e5c0d193d67aef8863d87d8d06f637e1",
+        "authors": [
+          "András Gyárfás"
+        ],
+        "locator": "Section VII, Miscellaneous Problems, page 14 of the Rényi Institute archive PDF, in the paragraph where Erdős attributes the induced-tree conjecture for triangle-free graphs to Gyárfás.",
+        "prior_credit": "András Gyárfás proposed the conjecture and Paul Erdős reported it. Gyárfás, Endre Szemerédi and Zsolt Tuza proved the cases of trees of radius two and of trees formed by attaching a star at one end of a path in their 1980 paper.\nAndrás Gyárfás 提出猜想，Paul Erdős 转述。Gyárfás、Endre Szemerédi 和 Zsolt Tuza 在 1980 年的论文中证明了半径为二的树，以及在路径一端接上一个星图所得到的树这两类情形。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every triangle-free graph $G$ of infinite chromatic number contain every finite tree $T$ as an induced subgraph?",
+          "title": "Gyárfás’s conjecture on induced finite trees in triangle-free graphs of infinite chromatic number (Erdős Problem 738)",
+          "value": "The formal statement makes explicit the two size conditions in the conjecture. The host has no finite proper coloring, and each finite tree must occur with all adjacencies and nonadjacencies preserved."
+        },
+        "zh": {
+          "statement": "每个具有无限色数的无三角形图 $G$，是否都含有每棵有限树 $T$ 作为诱导子图？",
+          "title": "Gyárfás 关于无限色数无三角形图中有限诱导树的猜想（Erdős 第 738 题）",
+          "value": "形式化命题明确了猜想中的大小条件。宿主图无法用有限种颜色正常着色，每棵有限树在其中的副本都须保留相邻和不相邻关系。"
+        }
+      }
+    }
+  }
 }
